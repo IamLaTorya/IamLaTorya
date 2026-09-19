@@ -4,8 +4,8 @@
 
 I'm a passionate **AI Software Engineer**. I love building technology that encourages people to pause, engage, and experience something positive.
 
-- 🌱 Currently learning: **Data Science**
-- 🔭 Working on: **Mini JavaScript Games**
+- 🌱 Currently learning: **ESports Coach**
+- 🔭 Working on: **Interactive Developments**
 - 🌍 Languages: **English**
 - ⚡ Fun fact: **I am lifelong learner**
 
