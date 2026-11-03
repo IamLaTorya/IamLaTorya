@@ -7,7 +7,7 @@ I'm a passionate **AI Software Engineer**. I love building technology that encou
 - 🌱 Currently learning: **ESports Coach**
 - 🔭 Working on: **Interactive Developments**
 - 🌍 Languages: **English**
-- ⚡ Fun fact: **I am lifelong learner**
+- ⚡ Fun fact: **I am a lifelong learner**
 
 ## My Skills 🧠
 
